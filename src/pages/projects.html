@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目经历 - 蔡丽雯</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        .back-link:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-header">
+        <a href="../../index.html" class="back-link">← 返回首页</a>
+        <h1 class="page-title" style="color: white; margin-bottom: 0;">项目经历</h1>
+    </div>
+
+    <main class="container" style="padding: 3rem 2rem;">
+        <div class="projects-grid">
+            <div class="project-card" style="opacity: 1;">
+                <div class="project-header">
+                    <h3>船舶焊接工艺智能决策系统</h3>
+                    <span class="project-tag">Hybrid-RAG · Knowledge Graph</span>
+                </div>
+                <p class="project-brief">
+                    基于双向检索增强生成（Hybrid-RAG）和知识图谱的智能决策系统，实现焊接工艺参数的精准推荐与优化。
+                </p>
+                <div class="project-tech">
+                    <span class="tech-badge">Neo4j</span>
+                    <span class="tech-badge">RAG</span>
+                    <span class="tech-badge">LLM</span>
+                </div>
+
+                <div class="project-section">
+                    <h3>项目演示</h3>
+                    <div style="margin-top: 1rem;">
+                        <video controls style="width: 100%; max-width: 800px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.15);">
+                            <source src="../../演示视频.mp4" type="video/mp4">
+                            您的浏览器不支持视频播放
+                        </video>
+                    </div>
+                </div>
+
+                <div class="project-section">
+                    <h3>技术架构</h3>
+                    <ul class="tech-list">
+                        <li>知识图谱构建：使用Neo4j存储焊接工艺领域知识</li>
+                        <li>混合检索：结合向量检索与知识图谱检索</li>
+                        <li>大语言模型：基于LLM实现工艺参数推荐</li>
+                        <li>系统采用微服务架构，支持高并发访问</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h3>核心成果</h3>
+                    <div class="achievements">
+                        <div class="achievement-card">
+                            <div class="achievement-number">95%</div>
+                            <div class="achievement-label">参数推荐准确率</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">40%</div>
+                            <div class="achievement-label">效率提升</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">3项</div>
+                            <div class="achievement-label">软件著作权</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" style="opacity: 1;">
+                <div class="project-header">
+                    <h3>多智能体自适应学习路径规划系统</h3>
+                    <span class="project-tag">Multi-Agent · Adaptive Learning</span>
+                </div>
+                <p class="project-brief">
+                    采用多Agent协作架构，实现个性化学习路径推荐，动态调整学习内容与难度。
+                </p>
+                <div class="project-tech">
+                    <span class="tech-badge">Multi-Agent</span>
+                    <span class="tech-badge">Recommendation</span>
+                    <span class="tech-badge">Adaptive</span>
+                </div>
+
+                <div class="project-section">
+                    <h3>项目演示</h3>
+                    <div style="margin-top: 1rem;">
+                        <a href="http://adapt-learn.online/" target="_blank" class="btn-detail" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+                            查看项目演示 → http://adapt-learn.online/
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-section">
+                    <h3>技术架构</h3>
+                    <ul class="tech-list">
+                        <li>多智能体系统：学习分析 Agent、内容推荐 Agent、进度跟踪 Agent 协作</li>
+                        <li>知识图谱：构建学科知识网络，实现精准定位学习薄弱点</li>
+                        <li>推荐算法：基于协同过滤与深度学习的混合推荐</li>
+                        <li>实时分析：学习行为数据分析，动态调整学习路径</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h3>核心成果</h3>
+                    <div class="achievements">
+                        <div class="achievement-card">
+                            <div class="achievement-number">10K+</div>
+                            <div class="achievement-label">注册用户</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">85%</div>
+                            <div class="achievement-label">学习满意度</div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-number">2项</div>
+                            <div class="achievement-label">发明专利</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 蔡丽雯. All rights reserved.</p>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

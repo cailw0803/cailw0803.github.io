@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 蔡丽雯</title>
+    <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">蔡丽雯</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#modules" class="nav-link">经历</a></li>
+                <li><a href="#contact" class="nav-link">联系我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">蔡丽雯</h1>
+                    <p class="hero-subtitle">仪器仪表工程 · 硕士研究生</p>
+                    <p class="hero-description">
+                        研究方向：大语言模型与知识图谱融合应用<br>
+                        专注多领域垂直场景下AI产品的设计与落地
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#modules" class="btn btn-primary">查看经历</a>
+                        <a href="#contact" class="btn btn-secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="src/assets/images/profile.png" alt="证件照" class="profile-photo">
+                </div>
+            </div>
+        </section>
+
+        <section id="modules" class="quick-entry">
+            <div class="container">
+                <h2 class="section-title">我的经历</h2>
+                <div class="quick-grid">
+                    <a href="src/pages/education.html" class="quick-card" data-animate="fade-up">
+                        <div class="quick-icon">🎓</div>
+                        <h3>教育背景</h3>
+                        <p>江苏科技大学<br>仪器仪表工程硕士</p>
+                    </a>
+                    <a href="src/pages/campus.html" class="quick-card" data-animate="fade-up" data-delay="100">
+                        <div class="quick-icon">🏫</div>
+                        <h3>校园经历</h3>
+                        <p>学生干部经历<br>多项荣誉称号</p>
+                    </a>
+                    <a href="src/pages/internship.html" class="quick-card" data-animate="fade-up" data-delay="200">
+                        <div class="quick-icon">💼</div>
+                        <h3>实习经历</h3>
+                        <p>工业智能化系统开发<br>RAG与知识图谱应用</p>
+                    </a>
+                    <a href="src/pages/projects.html" class="quick-card" data-animate="fade-up" data-delay="300">
+                        <div class="quick-icon">🚀</div>
+                        <h3>项目经历</h3>
+                        <p>核心项目展示<br>技术实现与成果</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">联系我</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>邮箱</h4>
+                                <p>your.email@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💻</span>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p><a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>留言板</h3>
+                        <form id="messageForm">
+                            <input type="text" placeholder="您的姓名" required>
+                            <input type="email" placeholder="您的邮箱" required>
+                            <textarea placeholder="留言内容" rows="4" required></textarea>
+                            <button type="submit" class="btn btn-primary">发送留言</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 蔡丽雯. All rights reserved.</p>
+    </footer>
+
+    <script src="src/scripts/main.js"></script>
+</body>
+</html>
